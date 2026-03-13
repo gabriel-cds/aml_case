@@ -83,6 +83,8 @@ Como complemento à metodologia aplicada, foi desenvolvido um agente de IA com f
 - Agent 3: ML Scoring
 - Agent 4: SAR Report
 
+[Clique aqui para conferir o projeto completo](https://github.com/gabriel-cds/aml_agent_case)
+
 ## Conclusão e Próximos Passos
 
 O projeto apresenta um framework AML-FT ponta a ponta, integrando dados, regras determinísticas, Machine Learning, inteligência artificial e investigação humana de forma explicável e alinhada à realidade de fintechs de pagamentos. 
